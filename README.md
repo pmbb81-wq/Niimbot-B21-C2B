@@ -117,7 +117,7 @@ Photos of the main board inside my printer. The board is marked **B21-6E030A**. 
 
 This is not my printer. It is an older B21 with a completely different, red main board.
 
-<p align="center"><img src="images/red-board-illustration.png" alt="Component map of the back of the red B21 board with the shorted diode D401 highlighted" width="800"><br><sub>Component map drawn for this page, not a photo. Positions are approximate and traces are simplified. The shorted diode D401 is marked in yellow. Click to enlarge.</sub></p>
+<p align="center"><img src="images/red-board-illustration.png" alt="Component map of the back of the red B21 board with the shorted diode D401 highlighted" width="800"><br><sub>Component map drawn for this page, not a photo. Positions are approximate, and only traces that could be seen in the photos are drawn (short stretches hidden under labels are joined by eye), so do not use it to check connections. The shorted diode D401 is marked in yellow. Click to enlarge.</sub></p>
 
 ### What happened
 
