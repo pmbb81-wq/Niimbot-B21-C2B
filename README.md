@@ -130,6 +130,8 @@ This is not my printer. It is an older B21 with a completely different, red main
 
 Read from the photos in the article.
 
+<p align="center"><img src="images/red-board-layout.svg" alt="Simplified drawing of the front and back of the red B21 board with the main parts labelled" width="800"></p>
+
 | Part | Marking | What it is |
 |---|---|---|
 | **U101** | STM32F103RET6 | Main microcontroller: Arm Cortex-M3, 512 KB flash, 64 KB SRAM |
@@ -142,7 +144,7 @@ Read from the photos in the article.
 | **J101** | +3.3V, G, CLK, DIO | SWD programming connector |
 | **ANT1, ANT2** | ANT1, ANT2 | Antenna connectors |
 | **J801** | 30 at one end | Wide connector for a flat flex cable, probably the print head |
-| **White 4-pin connector** | TAB-V | Battery connector |
+| **J901** | J901 | White battery connector |
 | **K901** | K901 | Power button |
 | **Black round part** | none | Buzzer |
 | **Battery** | none | Two 18650 cells in series |
