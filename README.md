@@ -110,3 +110,50 @@ Photos of the main board inside my printer. The board is marked **B21-6E030A**. 
 </table>
 
 </details>
+
+## Another B21: a repair story from China
+
+**Original article (Chinese, with photos): [B21 repair by 阿龙Fix on SMZDM](https://post.smzdm.com/p/a3d28m25/)**, published in December 2021.
+
+This is not my printer. It is an older B21 with a completely different, red main board.
+
+### What happened
+
+- The author got it cheaply on Xianyu, a Chinese second-hand marketplace, for about 24 yuan with shipping. It was sold as having a dead main board.
+- It only beeped, blinked and switched off. The battery was simply too low: once charged from an external supply, the printer worked again.
+- The real fault showed up on USB-C charging. The charge light stayed off, there was a burning smell and the back of the board got very hot.
+- The cause was a shorted diode, **D401**, next to the USB-C port. A new one cost 2.65 yuan, and after the swap charging, the app and printing all worked.
+
+> If a B21 seems dead and gets hot when charging, unplug it and check the diode next to the USB-C port for a short.
+
+### Parts on the red board
+
+Read from the photos in the article.
+
+| Part | Marking | What it is |
+|---|---|---|
+| **U101** | STM32F103RET6 | Main microcontroller: Arm Cortex-M3, 512 KB flash, 64 KB SRAM |
+| **Green module** | FSC-BW226 V1.2 | Feasycom Wi-Fi and Bluetooth module with its own antenna |
+| **D401** | D401 | Diode next to the USB-C port, the part that failed |
+| **U501** | AT8833 (faint) | Probably the driver for the paper feed motor |
+| **U701, U750** | 20329058 (both) | Two identical chips near the ANT1 and ANT2 connectors, probably RFID readers for the label roll |
+| **U801, U901, U902** | not readable | Not identified yet |
+| **Y101** | TXC, 8.0 | Probably the 8 MHz crystal for the main processor |
+| **J101** | +3.3V, G, CLK, DIO | SWD programming connector |
+| **ANT1, ANT2** | ANT1, ANT2 | Antenna connectors |
+| **J801** | 30 at one end | Wide connector for a flat flex cable, probably the print head |
+| **White 4-pin connector** | TAB-V | Battery connector |
+| **K901** | K901 | Power button |
+| **Black round part** | none | Buzzer |
+| **Battery** | none | Two 18650 cells in series |
+
+### Red board and my board compared
+
+| | Red board (older B21) | My B21-C2B |
+|---|---|---|
+| **Main processor** | STM32F103RET6 | GD32F350RBT6 |
+| **Processor flash** | 512 KB | 128 KB |
+| **Wireless** | Separate Wi-Fi and Bluetooth module | Realtek 8761ATT Bluetooth chip on the board |
+| **SWD port** | J101, labelled +3.3V, G, CLK, DIO | J1, labelled G, V, D, C (probably SWD) |
+
+> **Do not swap firmware between these two boards.** The processors are different.
